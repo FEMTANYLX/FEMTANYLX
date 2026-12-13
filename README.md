@@ -3,6 +3,8 @@
 
 [Pt-everypony](https://github.com/pt-everypony)
 
+[Pt-fandom](https://github.com/pt-fandom)
+
 </details>
 
 
