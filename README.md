@@ -1,9 +1,9 @@
 <details>
 <summary>$\color{#f2ecb3}{\normalsize{\texttt{Thank}}}$ $\color{#ffa3b1}{\normalsize{\texttt{ you}}}$ $\color{#fa57a9}{\normalsize{\texttt{‎𖹭}}}$</summary>
 
-$\color{#85d3ed}{\normalsize{\texttt{𓏵}}}$ [꒰ Pt-everypony ꒱](https://github.com/pt-everypony)
+$\color{#fa57a9}{\normalsize{\texttt{𓏵}}}$ [꒰ Pt-everypony ꒱](https://github.com/pt-everypony)
 
-$\color{#85d3ed}{\normalsize{\texttt{𓏵}}}$ [꒰ Pt-fandom ꒱](https://github.com/pt-fandom)
+$\color{#fa57a9}{\normalsize{\texttt{𓏵}}}$ [꒰ Pt-fandom ꒱](https://github.com/pt-fandom)
 
 
 </details>
