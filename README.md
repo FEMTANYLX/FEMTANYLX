@@ -1,6 +1,8 @@
 <details>
-  <summary> Thank you ♡</summary>
-  <p> </p>
+<summary>Thank you ♡</summary>
+
+[Pt-everypony](https://github.com/pt-everypony)
+
 </details>
 
 
