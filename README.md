@@ -1,9 +1,10 @@
 <details>
-<summary>Thank you ♡</summary>
+<summary>Thank you ‎𖹭</summary>
 
-[Pt-everypony](https://github.com/pt-everypony)
+𓏵 [꒰ Pt-everypony ꒱](https://github.com/pt-everypony)
 
-[Pt-fandom](https://github.com/pt-fandom)
+𓏵 [꒰ Pt-fandom ꒱](https://github.com/pt-fandom)
+
 
 </details>
 
