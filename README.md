@@ -1,8 +1,4 @@
-# FEMTANYLX
 
-## Summary
-
-A personal GitHub profile README for FEMTANYLX, featuring styled profile visuals, playful artwork, an animated introduction, and a live visitor counter.
 
 > work in progress mmm
 
