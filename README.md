@@ -2,7 +2,7 @@
 
 
 <details>
-<summary>$\color{#f2ecb3}{\normalsize{\texttt{Thank}}}$ $\color{#ffa3b1}{\normalsize{\texttt{ you}}}$ $\color{#fa57a9}{\normalsize{\texttt{‎𖹭}}}$ </summary> 
+<summary>$\color{#f2ecb3}{\normalsize{\texttt{Pony}}}$ $\color{#ffa3b1}{\normalsize{\texttt{Town}}}$ $\color{#fa57a9}{\normalsize{\texttt{‎Awards}}}$ $\color{#ff809f}{\normalsize{\texttt{‎𖹭}}}$ </summary> 
 
 $\color{#fa57a9}{\normalsize{\texttt{𓏵}}}$ [꒰ Pt-everypony ꒱](https://github.com/pt-everypony) $\color{#fa57a9}{\normalsize{\texttt{𓏵}}}$  [꒰ Pt-fandom ꒱](https://github.com/pt-fandom) 
 
