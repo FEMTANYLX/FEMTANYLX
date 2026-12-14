@@ -7,7 +7,7 @@ $\color{#fa57a9}{\normalsize{\texttt{𓏵}}}$ [꒰ Pt-everypony ꒱](https://git
 
 $\color{#fa57a9}{\normalsize{\texttt{𓏵}}}$ [꒰ Pt-fandom ꒱](https://github.com/pt-fandom)
 
-$\color{#fa57a9}{\normalsize{\texttt{𓏵}}}$ [꒰ Ponytown-colective ꒱](https://github.com/Ponttown-colevtive)
+$\color{#fa57a9}{\normalsize{\texttt{𓏵}}}$ [꒰ PonyTown-collective ꒱](https://github.com/PonyTown-collective)
 
 </details>
 
