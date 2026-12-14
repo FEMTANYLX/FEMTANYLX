@@ -4,7 +4,7 @@
 <details>
 <summary>$\color{#f2ecb3}{\normalsize{\texttt{𝑷ony}}}$ $\color{#ffa3b1}{\normalsize{\texttt{𝑻own}}}$ $\color{#fa57a9}{\normalsize{\texttt{‎𝑨wards}}}$ $\color{#b81cba}{\normalsize{\texttt{‎𖹭}}}$ </summary> 
 
-[꒰ Pt-everypony ꒱](https://github.com/pt-everypony) $\color{#f2ecb3}{\normalsize{\texttt{𓏵}}}$  [꒰ Pt-fandom ꒱](https://github.com/pt-fandom) 
+𓏵 [꒰ Pt-everypony ꒱](https://github.com/pt-everypony) $\color{#f2ecb3}{\normalsize{\texttt{𓏵}}}$  [꒰ Pt-fandom ꒱](https://github.com/pt-fandom) 
 
 $\color{#ffa3b1}{\normalsize{\texttt{𓏵}}}$  [꒰ PonyTown-collective ꒱](https://github.com/PonyTown-collective)
 
