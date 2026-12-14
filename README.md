@@ -1,4 +1,4 @@
-> Still work in progress ejhsjehajehs / repository better viewed on phone :(
+> Still work in progress 
 
 <details>
 <summary>$\color{#f2ecb3}{\normalsize{\texttt{Thank}}}$ $\color{#ffa3b1}{\normalsize{\texttt{ you}}}$ $\color{#fa57a9}{\normalsize{\texttt{‎𖹭}}}$</summary>
