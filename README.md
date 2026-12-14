@@ -1,7 +1,8 @@
-> Still work in progress 
+> Still work in progress
+
 
 <details>
-<summary>$\color{#f2ecb3}{\normalsize{\texttt{Thank}}}$ $\color{#ffa3b1}{\normalsize{\texttt{ you}}}$ $\color{#fa57a9}{\normalsize{\texttt{‎𖹭}}}$</summary> 
+<summary>$\color{#f2ecb3}{\normalsize{\texttt{Thank}}}$ $\color{#ffa3b1}{\normalsize{\texttt{ you}}}$ $\color{#fa57a9}{\normalsize{\texttt{‎𖹭}}}$ <img width="70" height="70" alt="brawl-stars-lola" src="https://github.com/user-attachments/assets/f073692b-7e86-4838-b71d-66d32c43e540" /> </summary> 
 
 $\color{#fa57a9}{\normalsize{\texttt{𓏵}}}$ [꒰ Pt-everypony ꒱](https://github.com/pt-everypony) $\color{#fa57a9}{\normalsize{\texttt{𓏵}}}$  [꒰ Pt-fandom ꒱](https://github.com/pt-fandom) 
 
