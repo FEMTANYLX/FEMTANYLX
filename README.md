@@ -29,7 +29,7 @@ $\color{#0d1017}{\normalsize{\texttt{— .⊹ ࣪ ˖໒꒱𓏵 ⊹ ˖ }}}$ ![](h
 $\color{#fa57a9}{\normalsize{\texttt{b}}}$ $\color{#ffd857}{\normalsize{\texttt{i g}}}$ e n $\color{#b13dd4}{\normalsize{\texttt{d e}}}$ $\color{#69a6f5}{\normalsize{\texttt{r !}}}$ <br><br>
    $\color{#b81cba}{\normalsize{\texttt{DNC}}}$ $\color{#fa57a9}{\normalsize{\texttt{my}}}$ $\color{#ffa3b1}{\normalsize{\texttt{skins}}}$ <br>
    $\color{#ffa3b1}{\normalsize{\texttt{Ask}}}$ $\color{#fa57a9}{\normalsize{\texttt{for}}}$ $\color{#b81cba}{\normalsize{\texttt{insp}}}$ <br>
-   𓏵
+   $\color{#69a6f5}{\normalsize{\texttt{𓏵}}}$
     </td>
   </tr>
 </table>
