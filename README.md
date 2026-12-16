@@ -22,7 +22,7 @@ $\color{#0d1017}{\normalsize{\texttt{— .⊹ ࣪ ˖໒꒱𓏵 ⊹ ˖ }}}$ ![](h
     
 
   ## Pony Town's Lola </b> <br>
-  $\color{#f2ecb3}{\normalsize{\texttt{Nami}}}$ /$\color{#ffa3b1}{\normalsize{\texttt{Cyruz}}}$ <br>
+  $\color{#f2ecb3}{\normalsize{\texttt{Nami}}}$ / $\color{#ffa3b1}{\normalsize{\texttt{Cyruz}}}$ <br>
   15 years — 17+ iwc <br> <br>
    any/all prnsᅠᅠ 𖹭ᅠᅠ bigender <br><br>
    DNC my skins <br>
