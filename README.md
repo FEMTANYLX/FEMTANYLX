@@ -23,7 +23,7 @@ $\color{#0d1017}{\normalsize{\texttt{— .⊹ ࣪ ˖໒꒱𓏵 ⊹ ˖ }}}$ ![](h
 
   ## Pony Town's Lola </b> <br>
   $\color{#f2ecb3}{\normalsize{\texttt{Nami}}}$ / $\color{#ffa3b1}{\normalsize{\texttt{Cyruz}}}$ <br>
-  $\color{#fa57a9}{\normalsize{\texttt{15}}}$ $\color{#f2ecb3}{\normalsize{\texttt{years}}}$ — 17+ iwc <br> <br>
+  $\color{#fa57a9}{\normalsize{\texttt{15}}}$ $\color{#ffa3b1}{\normalsize{\texttt{years}}}$ — 17+ iwc <br> <br>
    any/all prnsᅠᅠ 𖹭ᅠᅠ bigender <br><br>
    DNC my skins <br>
    Ask for insp <br>
