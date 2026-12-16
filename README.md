@@ -18,7 +18,7 @@ $\color{#0d1017}{\normalsize{\texttt{— .⊹ ࣪ ˖໒꒱𓏵 ⊹ ˖ }}}$ ![](h
 
 
 
-
+<img width="400" height="12" alt="so3vs6" src="https://github.com/user-attachments/assets/ed0ea4b2-1df7-44eb-8f83-93dd613d7c04" />
 
 
 
