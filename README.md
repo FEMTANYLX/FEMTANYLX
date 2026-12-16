@@ -22,9 +22,8 @@ $\color{#0d1017}{\normalsize{\texttt{— .⊹ ࣪ ˖໒꒱𓏵 ⊹ ˖ }}}$ ![](h
     
 
   ## Pony Town's Lola </b> <br>
-  $\color{#f2ecb3}{\normalsize{\texttt{Nami}}}$ / $\color{#ffa3b1}{\normalsize{\texttt{Cyruz}}}$ <br>
-  $\color{#fa57a9} <br> <br>
-   $\color{#ffa3b1}{\normalsize{\texttt{any}}}$ / $\color{#fa57a9}{\normalsize{\texttt{all}}}$ $\color{#b81cba}{\normalsize{\texttt{prns}}}$ <br>
+  $\color{#ffa3b1}{\normalsize{\texttt{Nami}}}$ $\color{#b81cba}{\normalsize{\texttt{/}}}$ $\color{#fa57a9}{\normalsize{\texttt{Cyruz}}}$ <br> <br>
+   $\color{#ffa3b1}{\normalsize{\texttt{any}}}$ $\color{#69a6f5}{\normalsize{\texttt{/}}}$ $\color{#fa57a9}{\normalsize{\texttt{all}}}$ $\color{#b81cba}{\normalsize{\texttt{prns}}}$ <br>
    $\color{#fa57a9}{\normalsize{\texttt{♡}}}$ <br>
 $\color{#fa57a9}{\normalsize{\texttt{b}}}$ $\color{#ffd857}{\normalsize{\texttt{i g}}}$ e n $\color{#b13dd4}{\normalsize{\texttt{d e}}}$ $\color{#69a6f5}{\normalsize{\texttt{r !}}}$ <br><br>
    $\color{#b81cba}{\normalsize{\texttt{DNC}}}$ $\color{#fa57a9}{\normalsize{\texttt{my}}}$ $\color{#ffa3b1}{\normalsize{\texttt{skins}}}$ <br>
