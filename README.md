@@ -26,7 +26,7 @@ $\color{#0d1017}{\normalsize{\texttt{— .⊹ ࣪ ˖໒꒱𓏵 ⊹ ˖ }}}$ ![](h
   $\color{#fa57a9}{\normalsize{\texttt{15}}}$ $\color{#ffa3b1}{\normalsize{\texttt{years}}}$ — $\color{#fa57a9}{\normalsize{\texttt{17+}}}$ $\color{#b81cba}{\normalsize{\texttt{iwc}}}$ <br> <br>
    $\color{#ffa3b1}{\normalsize{\texttt{any}}}$ / $\color{#fa57a9}{\normalsize{\texttt{all}}}$ $\color{#b81cba}{\normalsize{\texttt{prns}}}$ᅠᅠ $\color{#ffa3b1}{\normalsize{\texttt{𖹭}}}$ᅠᅠ bigender <br><br>
    $\color{#b81cba}{\normalsize{\texttt{DNC}}}$ $\color{#fa57a9}{\normalsize{\texttt{my}}}$ $\color{#ffa3b1}{\normalsize{\texttt{skins}}}$ <br>
-   Ask for insp <br>
+   $\color{#ffa3b1}{\normalsize{\texttt{Ask}}}$ $\color{#fa57a9}{\normalsize{\texttt{for}}}$ $\color{#b81cba}{\normalsize{\texttt{insp}}}$ <br>
    𓏵
     </td>
   </tr>
