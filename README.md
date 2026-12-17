@@ -7,7 +7,7 @@
 
 $\color{#ffa3b1}{\normalsize{\texttt{𓏵}}}$  [꒰ PonyTown-collective ꒱](https://github.com/PonyTown-collective)
 
-
+</details>
 
 
 <img width="951" height="601" alt="141 sin título_20261212204837" src="https://github.com/user-attachments/assets/6bed592c-da81-4ff7-a87d-8ef86565289a" />
