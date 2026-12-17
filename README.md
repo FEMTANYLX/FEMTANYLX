@@ -1,7 +1,7 @@
 ### wip
 
 <details>
-<summary>$\color{#f2ecb3}{\normalsize{\texttt{𝑷ony}}}$ $\color{#ffa3b1}{\normalsize{\texttt{𝑻own's}}}$ $\color{#fa57a9}{\normalsize{\texttt{‎𝑨wards}}}$ $\color{#b81cba}{\normalsize{\texttt{‎𖹭}}}$ </summary> 
+<summary>$\color{#f2ecb3}{\normalsize{\texttt{𝑷ony}}}$ $\color{#ffa3b1}{\normalsize{\texttt{𝑻own's}}}$ $\color{#fa57a9}{\normalsize{\texttt{‎𝑳ola}}}$ $\color{#b81cba}{\normalsize{\texttt{‎𖹭}}}$ </summary> 
 
 𓏵 [꒰ Pt-everypony ꒱](https://github.com/pt-everypony) $\color{#f2ecb3}{\normalsize{\texttt{𓏵}}}$  [꒰ Pt-fandom ꒱](https://github.com/pt-fandom) 
 
