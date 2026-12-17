@@ -17,7 +17,7 @@ $\color{#ffa3b1}{\normalsize{\texttt{𓏵}}}$  [꒰ PonyTown-collective ꒱](htt
 
 <div align="center">
 
-![](https://komarev.com/ghpvc/?username=FEMTANYLX&abbreviated=true&style=plastic&color=fa57a9&label=⊹˖+𝐃arlings+ᵗ᷒ᰰ)
+![](https://komarev.com/ghpvc/?username=FEMTANYLX&abbreviated=true&style=flat&color=fa57a9&label=⊹˖+𝐃arlings+ᵗ᷒ᰰ)
 
 </div>
 
