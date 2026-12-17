@@ -1,4 +1,3 @@
-> Still work in progress — repository better viewed on phone.
 
 
 <details>
