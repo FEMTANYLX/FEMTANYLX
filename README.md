@@ -23,6 +23,10 @@
 
 <img width="1280" height="356" alt="134 sin título_20261216004145" src="https://github.com/user-attachments/assets/e860495f-c958-42e1-8849-58ba32b08e11" />
 
+</details>
+
+<div align="center">
+
 <details>
 <summary>$\color{#f2ecb3}{\normalsize{\texttt{𝑷ony}}}$ $\color{#ffa3b1}{\normalsize{\texttt{𝑻own's}}}$ $\color{#fa57a9}{\normalsize{\texttt{‎𝑳ola}}}$ $\color{#b81cba}{\normalsize{\texttt{‎𖹭}}}$ </summary> 
 
@@ -31,3 +35,5 @@
 $\color{#ffa3b1}{\normalsize{\texttt{𓏵}}}$  [꒰ PonyTown-collective ꒱](https://github.com/PonyTown-collective)
 
 </details>
+
+</div>
