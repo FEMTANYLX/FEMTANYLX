@@ -21,11 +21,7 @@
 
 
 
-<img width="400" height="12" alt="so3vs6" src="https://github.com/user-attachments/assets/ed0ea4b2-1df7-44eb-8f83-93dd613d7c04" />
 
-
-
-<img width="1280" height="356" alt="134 sin título_20261216004145" src="https://github.com/user-attachments/assets/e860495f-c958-42e1-8849-58ba32b08e11" />
 
 </details>
 
