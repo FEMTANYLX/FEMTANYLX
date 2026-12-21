@@ -1,7 +1,25 @@
 > wip
 
 
+<img width="400" height="12" alt="so3vs6" src="https://github.com/user-attachments/assets/ed0ea4b2-1df7-44eb-8f83-93dd613d7c04" />
 
+
+
+<img width="1280" height="356" alt="134 sin título_20261216004145" src="https://github.com/user-attachments/assets/e860495f-c958-42e1-8849-58ba32b08e11" />
+
+
+<div align="center">
+
+<details>
+<summary>$\color{#f2ecb3}{\normalsize{\texttt{𝑷ony}}}$ $\color{#ffa3b1}{\normalsize{\texttt{𝑻own's}}}$ $\color{#fa57a9}{\normalsize{\texttt{‎𝑳ola}}}$ $\color{#b81cba}{\normalsize{\texttt{‎𖹭}}}$ </summary> 
+
+𓏵 [꒰ Pt-everypony ꒱](https://github.com/pt-everypony) $\color{#f2ecb3}{\normalsize{\texttt{𓏵}}}$  [꒰ Pt-fandom ꒱](https://github.com/pt-fandom) 
+
+$\color{#ffa3b1}{\normalsize{\texttt{𓏵}}}$  [꒰ PonyTown-collective ꒱](https://github.com/PonyTown-collective)
+
+</details>
+
+</div>
 
 
 
@@ -23,15 +41,3 @@
 
 
 
-<div align="center">
-
-<details>
-<summary>$\color{#f2ecb3}{\normalsize{\texttt{𝑷ony}}}$ $\color{#ffa3b1}{\normalsize{\texttt{𝑻own's}}}$ $\color{#fa57a9}{\normalsize{\texttt{‎𝑳ola}}}$ $\color{#b81cba}{\normalsize{\texttt{‎𖹭}}}$ </summary> 
-
-𓏵 [꒰ Pt-everypony ꒱](https://github.com/pt-everypony) $\color{#f2ecb3}{\normalsize{\texttt{𓏵}}}$  [꒰ Pt-fandom ꒱](https://github.com/pt-fandom) 
-
-$\color{#ffa3b1}{\normalsize{\texttt{𓏵}}}$  [꒰ PonyTown-collective ꒱](https://github.com/PonyTown-collective)
-
-</details>
-
-</div>
