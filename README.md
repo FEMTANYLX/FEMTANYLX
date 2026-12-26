@@ -1,4 +1,12 @@
-> idk anymore
+> wip aughshejhsjr
+
+</details>
+
+<div align="center">
+
+![](https://komarev.com/ghpvc/?username=FEMTANYLX&abbreviated=true&style=flat&color=fa57a9&label=⊹˖+𝐃arlings+ᵗ᷒ᰰ)
+
+</div>
 
 <div align="center">
   
@@ -17,13 +25,7 @@
 
 $\color{#ffa3b1}{\normalsize{\texttt{𓏵}}}$  [꒰ PonyTown-collective ꒱](https://github.com/PonyTown-collective)
 
-</details>
 
-<div align="center">
-
-![](https://komarev.com/ghpvc/?username=FEMTANYLX&abbreviated=true&style=flat&color=fa57a9&label=⊹˖+𝐃arlings+ᵗ᷒ᰰ)
-
-</div>
 
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Margarine&size=24&duration=4300&pause=false&000&color=fa57a9&center=true&vCenter=false&width=580&height=60&lines=You+say+that+I'm+kinda+difficult%2C;But+it's+always+someone+else's+fault;Got+you+wrapped+around+my+finger%2C+babe;You+can+count+on+me+to+misbehave~;Primadonna+girl+!;Fill+the+void+up+with+celluloid;Take+a+picture%2C+I'm+with+the+boys;Get+what+I+want+'cause+I+ask+for+it%2C;Not+because+I'm+really+that+deserving+of+it;Living+life+like+I'm+in+a+play%2C;In+the+limelight+I+want+to+stay~;I+know+I've+got+a+big+ego...;I+really+don't+know+why+It's+such+a+big+deal+tho!)](https://git.io/typing-svg)
