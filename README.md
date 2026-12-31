@@ -6,7 +6,6 @@
   
 <img width="575" height="73" alt="1hkrpi" src="https://github.com/user-attachments/assets/f06921d6-74ce-4b81-8f24-8c3d04a55b52" />  
 </details>
-
 </div>
 
 <div align="center">
