@@ -1,10 +1,10 @@
-> burp
+> rmking ig?? idk atp 
     
 </details>
 
 <div align="center">
 
-![](https://komarev.com/ghpvc/?username=FEMTANYLX&abbreviated=true&style=flat&color=fa57a9&label=⊹˖+𝐃arlings+ᵗ᷒ᰰ)
+![](https://komarev.com/ghpvc/?username=FEMTANYLX&abbreviated=true&style=flat&color=fa57a9&label=♡+)
 
 </div>
 
